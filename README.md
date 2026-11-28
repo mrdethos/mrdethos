@@ -1,11 +1,10 @@
 ## Sobre Mim
 
-Desenvolvedor full-stack com experiência e foco em automação, sistemas web e back-end. Atualmente trabalho como desenvolvedor back-end na Sem Processo, onde grande parte das minhas contribuições estão sob outra conta corporativa.
+Desenvolvedor back-end com experiência e foco em automação, sistemas web e back-end. Atualmente trabalho como desenvolvedor back-end na Sem Processo, onde grande parte das minhas contribuições estão sob outra conta corporativa.
 
 Essa conta serve apenas para projetos pessoais.
 
 📌 Minha conta profissional: [@dcamposss](https://github.com/dcamposss)
-(Atenção: repositórios corporativos obviamente são privados)
 
 ---
 
