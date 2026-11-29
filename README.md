@@ -1,4 +1,4 @@
-## Hi, I'm Daniel 👋
+## Hi, I'm Daniel
 
 Back-end developer from Santos, Brazil, with 4 years of experience in **Python** and **Node.js**. I build REST APIs, job orchestration on AWS, and automations that keep running when the systems they depend on don't.
 
